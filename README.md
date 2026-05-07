@@ -1,24 +1,24 @@
-﻿# Brewery System Management
+﻿# Brewery Management System
 
-A Java brewery management system for tracking inventory, recipes, and production batches.
+A Java brewery management system for organizing ingredients, inventory, recipes, and production batches.
 
 ## Tech Stack
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 
 ## Features
-- Models brewery ingredients and quantities
-- Manages inventory state through an InventoryManager
-- Organizes recipes and production batches with package-level domain classes
+- Tracks brewery inventory items and ingredient quantities
+- Models recipes and production batches
+- Includes manager classes for inventory and production workflows
 
 ## Getting Started
 
 ### Prerequisites
-Java JDK 17 or newer; IntelliJ IDEA or another Java IDE is optional.
+Java JDK 17 or newer.
 
 ### Installation
-1. Open the project folder in IntelliJ IDEA or another Java IDE.
-1. Compile the files under `src/`.
-1. Run the main class, usually `Main.java` or the demo class named in `src/`.
+1. Open the project folder in a Java IDE or terminal.
+1. Compile the Java files under `src/`.
+1. Run the main/demo class listed in the source tree.
 
 ## Project Structure
 ```text
@@ -26,11 +26,12 @@ Java JDK 17 or newer; IntelliJ IDEA or another Java IDE is optional.
 - src
 - .gitignore
 - Brewery system management.iml
+- README.md
 - Software_Functionality_Report.docx
 ```
 
-## Course Context
-Sree Java coursework.
+## Academic Context
+Developed as a Java academic project.
 
 ---
 *Academic project - not intended for production use.*
